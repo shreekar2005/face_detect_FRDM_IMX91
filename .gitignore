@@ -1,0 +1,22 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# virtual environment
+venv/
+.env
+
+# snapshots
+snapshot.jpg
+
+# opencv temp files
+*.log
+
+# vscode / editor
+.vscode/
+.idea/
+
+# system files
+.DS_Store
